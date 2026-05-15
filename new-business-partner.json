@@ -1,0 +1,17 @@
+[
+  {
+    "CompanyDatabase": "TEST_DE_HHG_TXNL_STG3",
+    "BPType": "Direct Vendor",
+    "CardName": "New Supplier Example",
+    "CardType": "Supplier",
+    "TaxId": "DE123456789",
+    "Currency": "EUR",
+    "PaymentTerms": "30",
+    "PymntGroup": "30D",
+    "Address": "Example Street 1, Berlin",
+    "Country": "DE",
+    "Phone": "+49 123 456 789",
+    "Email": "new.supplier@example.com",
+    "EmployeeSurname": "Kukkadapu"
+  }
+]
